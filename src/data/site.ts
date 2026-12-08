@@ -96,10 +96,10 @@ export const site = {
   // Textos alternativos das quatro imagens que mudam por cliente.
   alts: {
     hero: "Nutricionista Beatriz Oliveira, de jaleco branco, sentada em uma cadeira de madeira",
-    about: "Nutricionista Beatriz Oliveira, de jaleco, fazendo a avaliação de dobras cutâneas com o adipômetro",
+    about: "Nutricionista Beatriz Oliveira, de jaleco branco, sentada em uma cadeira de madeira",
     consultorio:
       "Logo da nutricionista Beatriz Oliveira em letras verdes na parede do consultório, com os ícones de melancia, DNA e mente",
-    atendimento: "Mãos da nutricionista Beatriz Oliveira medindo as dobras cutâneas de uma paciente com o adipômetro",
+    atendimento: "Nutricionista Beatriz Oliveira, de jaleco, fazendo a avaliação de dobras cutâneas de uma paciente com o adipômetro",
   },
   assets: {
     logo: "/assets/images/logo-nutricionista-beatriz-oliveira.svg",

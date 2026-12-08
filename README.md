@@ -30,9 +30,9 @@ Em `public/assets/images/`:
 | --- | --- | --- | --- |
 | Fundo do hero (desktop e celular) | `hero-beatriz-oliveira.webp` · `hero-mobile-beatriz-oliveira.webp` | 1920×1000 (fundo de estúdio estendido à esquerda e clareado para o texto) · 800×850 | Retrato dela de jaleco (página de links) |
 | Prévia de link (Open Graph) | `og-beatriz-oliveira.webp` | 1200×630 | Hero + logo |
-| Sobre a profissional | `sobre-beatriz-oliveira.webp` | 920×1200 | Ela fazendo a avaliação com o adipômetro (Google) |
-| Consultório | `consultorio-beatriz-oliveira.webp` | 1160×760 | Logo na parede do consultório (Google) |
-| Atendimento | `atendimento-beatriz-oliveira.webp` | 1160×760 | Detalhe da avaliação com o adipômetro (Google) |
+| Sobre a profissional | `sobre-beatriz-oliveira.webp` | 920×1200 | Retrato dela de jaleco (página de links) |
+| Consultório | `consultorio-beatriz-oliveira.webp` | 920×1150 (4:5) | Logo na parede do consultório (Google) |
+| Atendimento | `atendimento-beatriz-oliveira.webp` | 920×1150 (4:5) | Ela fazendo a avaliação com o adipômetro (Google) |
 | Favicon | `favicon-beatriz-oliveira.webp` | 256×256 | "B" do logo |
 
 ## Pendências antes da publicação definitiva
