@@ -99,7 +99,7 @@ export const site = {
     about: "Nutricionista Beatriz Oliveira, de jaleco branco, sentada em uma cadeira de madeira",
     consultorio:
       "Logo da nutricionista Beatriz Oliveira em letras verdes na parede do consultório, com os ícones de melancia, DNA e mente",
-    atendimento: "Nutricionista Beatriz Oliveira, de jaleco, fazendo a avaliação de dobras cutâneas de uma paciente com o adipômetro",
+    atendimento: "Nutricionista Beatriz Oliveira, de jaleco, durante a avaliação física de uma paciente",
   },
   assets: {
     logo: "/assets/images/logo-nutricionista-beatriz-oliveira.svg",
