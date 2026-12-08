@@ -2,7 +2,7 @@
 
 Site institucional estático, responsivo e otimizado para SEO local da **Beatriz Oliveira**, nutricionista em comportamento alimentar, obesidade e emagrecimento em Sapucaia do Sul/RS, com dados estruturados (Schema.org) e conversão via WhatsApp.
 
-Base: template Astro do Studio Tchê (mesma estrutura, classes e fontes Newsreader + DM Sans dos sites da [Lenara Limberger](https://github.com/studiotche/nutricionista-lenara-limberger), da [Talia Guimarães](https://github.com/studiotche/nutricionista-talia-guimaraes) e da [Caroline Piacheski](https://github.com/studiotche/nutricionista-caroline-piacheski)), com a paleta da identidade visual dela: verde-sálvia do logo (`#4E6A49`; `#3A4F37` nos blocos escuros) e o areia da página de links (`#D9C6AE` sobre o verde e marrom-areia `#7A5A3C` nas etiquetas, para ter contraste). O token `--block` define o fundo dos blocos escuros (faixa de diferenciais, Sobre, contato e rodapé).
+Base: template Astro do Studio Tchê (mesma estrutura, classes e fontes Newsreader + DM Sans dos sites da [Lenara Limberger](https://github.com/studiotche/nutricionista-lenara-limberger), da [Talia Guimarães](https://github.com/studiotche/nutricionista-talia-guimaraes) e da [Caroline Piacheski](https://github.com/studiotche/nutricionista-caroline-piacheski)), com a paleta do logo dela ajustada à foto do hero: verde do logo e da planta (`#4E6A49`; `#3A4F37` nos blocos escuros), fundos em pêssego/blush da parede da foto (`#FCF5F1` e `#F6E6DE`) e o cobre da cadeira e do cabelo (`#9C4F2A`) nas etiquetas e detalhes, com pêssego claro (`#F2C7AE`) sobre o verde. O token `--block` define o fundo dos blocos escuros (faixa de diferenciais, Sobre, contato e rodapé).
 
 ## Stack
 
@@ -28,7 +28,7 @@ Em `public/assets/images/`:
 
 | Imagem | Arquivo | Tamanho | Origem |
 | --- | --- | --- | --- |
-| Fundo do hero (desktop e celular) | `hero-beatriz-oliveira.webp` · `hero-mobile-beatriz-oliveira.webp` | 1920×1000 (fundo de estúdio estendido à esquerda e clareado para o texto) · 800×850 | Retrato dela de jaleco (página de links) |
+| Fundo do hero (desktop e celular) | `hero-beatriz-oliveira.webp` · `hero-mobile-beatriz-oliveira.webp` | 1920×1000 · 800×850 (recorte centrado nela) | Retrato dela de jaleco no fundo pêssego, enviado pelo estúdio |
 | Prévia de link (Open Graph) | `og-beatriz-oliveira.webp` | 1200×630 | Hero + logo |
 | Sobre a profissional | `sobre-beatriz-oliveira.webp` | 920×1200 | Retrato dela de jaleco (página de links) |
 | Consultório | `consultorio-beatriz-oliveira.webp` | 1160×760 | Logo na parede do consultório, inteiro com os ícones (Google) |

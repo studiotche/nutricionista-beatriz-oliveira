@@ -5,7 +5,8 @@
 // - Página de links (msha.ke/nutribeaollvr_): apresentação ("comer sem ficar presa a um papel", nutrição
 //   individualizada e simplificada), especializações (Comportamento Alimentar, Obesidade com ênfase em emagrecimento
 //   e Transtornos Alimentares), WhatsApp, e-mail e o retrato dela de jaleco.
-// - Identidade visual: o logo da parede (script em verde-sálvia + "NUTRICIONISTA") e o areia da página de links.
+// - Identidade visual: o logo da parede (script em verde-sálvia + "NUTRICIONISTA"), com as cores ajustadas à foto do hero
+//   (pêssego da parede, verde da planta e cobre da cadeira).
 
 const googleProfile =
   "https://www.google.com/maps/place/Nutricionista+Beatriz+Oliveira/@-29.8116885,-51.1412842,17z/data=!4m6!3m5!1s0x95196f76cf0500d3:0x279c04585d32a44f!8m2!3d-29.8116885!4d-51.1412842!16s%2Fg%2F11ss8d0vxk";
